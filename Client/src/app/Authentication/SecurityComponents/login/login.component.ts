@@ -26,9 +26,7 @@ export class LoginComponent {
   }
   login(event: Event) {
     event.preventDefault();
-
-    console.log(`Login: ${this.model.email} / ${this.model.password}`);
-
+debugger;
     this.authService
       .login(this.model)
       .subscribe(() => {

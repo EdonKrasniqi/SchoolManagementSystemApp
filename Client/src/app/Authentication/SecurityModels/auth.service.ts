@@ -40,6 +40,7 @@ export class AuthService {
 
 
   login(user: AuthRequest): Observable<AuthResponse> {
+    debugger;
     return this.http
       .post<AuthResponse>(api + 'login', user)
       .pipe(
